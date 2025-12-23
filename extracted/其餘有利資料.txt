@@ -1,0 +1,26 @@
+其餘有利資料
+ 
+第二十屆數位訊號處理創思設計競賽  佳作  
+
+ 
+2025 數位生活科技研討會暨民生電子論壇  最佳論文獎  
+
+ 
+TANET2025 論文接受信  
+  
+
+開發 專案合集  
+個人github主頁：https://github.com/circledog  
+畢業專題： https://github.com/circledog/111Project.git  (merge_version  branch） 
+ 
+ 
+ELK 與機器學習融合於異常偵測之應用：以  CPU 與 HTTP 流量 分析為例 之
+原始碼 :https://github.com/circledog/network_ML  
+ 
+  
+
+自製Ansible教學範例： https://github.com/circledog/ansible_exp  
+ 
+協助校方製作英文版校網： https://github.com/circledog/ENweb.git  
+ 
+ 

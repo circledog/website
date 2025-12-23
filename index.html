@@ -1,0 +1,388 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>周晨峻｜個人部落格與簡歷</title>
+    <meta name="description" content="周晨峻的個人部落格與簡歷，聚焦多節點容器化運算與生成式 AI 的研究與專案實作。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero" id="top">
+        <nav class="nav wrap">
+          <div class="nav__brand">周晨峻</div>
+          <div class="nav__links">
+            <a href="#about">關於</a>
+            <a href="#timeline">里程碑</a>
+            <a href="#blog">部落格</a>
+            <a href="#projects">作品</a>
+            <a href="#awards">獎項</a>
+            <a href="#plan">計畫</a>
+            <a href="#contact">聯絡</a>
+          </div>
+        </nav>
+        <div class="hero__grid wrap">
+          <div class="hero__photo" data-reveal style="--delay: 0ms;">
+            <img src="data/大頭照.jpg" alt="周晨峻的大頭照" />
+            <div class="hero__stamp">資工系</div>
+          </div>
+          <div class="hero__intro" data-reveal style="--delay: 120ms;">
+            <p class="eyebrow">個人部落格｜履歷</p>
+            <h1>周晨峻</h1>
+            <p class="lead">
+              目前就讀於國立澎湖科技大學資訊工程系，關注多節點容器化運算與生成式 AI。
+              喜歡把研究做成可落地的系統，從 K3s/ELK 異常偵測到 QLoRA 微調平台。
+            </p>
+            <div class="hero__meta">
+              <div>
+                <span>現職</span>
+                國立澎湖科技大學 資訊工程系學生
+              </div>
+              <div>
+                <span>出生地</span>
+                新北市樹林區
+              </div>
+              <div>
+                <span>研究興趣</span>
+                多節點容器化運算、生成式人工智慧
+              </div>
+              <div>
+                <span>Email</span>
+                <a href="mailto:d11405040@ems.npu.edu.tw">d11405040@ems.npu.edu.tw</a>
+              </div>
+              <div>
+                <span>GitHub</span>
+                <a href="https://github.com/circledog" target="_blank" rel="noreferrer">github.com/circledog</a>
+              </div>
+            </div>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#blog">閱讀我的筆記</a>
+              <a class="btn btn--ghost" href="#projects">查看作品</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section id="about" class="section">
+          <div class="wrap" data-reveal>
+            <div class="section__head">
+              <h2>關於我</h2>
+              <p>
+                我出生於新北市樹林區，從國中開始對資訊科技領域產生濃厚興趣，高職就讀資訊科，
+                大學接續就讀資工系，三年成績維持系排約前四。除了課業，我也會主動研究自己喜歡的課題，
+                盡量在能力範圍內爭取機會累積實力，不侷限於軟體或硬體。
+              </p>
+              <p>
+                我是個隨和、樂於合作且積極的人，面對不熟悉的工作會主動學習並完成任務。
+                這份特質讓我在 OHPC 標案、競賽專題與畢業專題中都能主動承擔關鍵任務。
+              </p>
+            </div>
+            <div class="focus-grid">
+              <article class="focus-card" data-reveal style="--delay: 0ms;">
+                <h3>生成式 AI / QLoRA</h3>
+                <p>
+                  畢業專題以 Taiwan-LLM-7B 為基礎，結合 4-bit 量化與低秩適應，
+                  完成從資料分析、訓練監控到推理部署的 MLOps 管線。
+                </p>
+              </article>
+              <article class="focus-card" data-reveal style="--delay: 90ms;">
+                <h3>容器化與監控實作</h3>
+                <p>
+                  在 K3s 環境建置 ELK，搭配 Prometheus、Zabbix 進行日誌與告警系統部署，
+                  並以 Ansible 實現多節點自動化佈署。
+                </p>
+              </article>
+              <article class="focus-card" data-reveal style="--delay: 180ms;">
+                <h3>IoT 互動專題</h3>
+                <p>
+                  「植感盆栽」結合感測器、模糊邏輯與 OLED 表情顯示，搭配手機 App
+                  讓植物「表達」狀態，獲 20 屆 DSP 創思競賽佳作。
+                </p>
+              </article>
+              <article class="focus-card" data-reveal style="--delay: 270ms;">
+                <h3>教學與推廣</h3>
+                <p>
+                  大三上擔任組合語言課程助教，並參與 USR 計畫引導國小生認識生成式 AI，
+                  讓技術更貼近生活。
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="timeline" class="section section--alt">
+          <div class="wrap" data-reveal>
+            <h2>學習里程碑</h2>
+            <div class="timeline">
+              <div class="timeline__item">
+                <div class="timeline__time">國中 → 大學</div>
+                <div class="timeline__content">
+                  從國中開始投入資訊領域，高職就讀資訊科，大學就讀資工系並持續保持系排約前四。
+                </div>
+              </div>
+              <div class="timeline__item">
+                <div class="timeline__time">大三上</div>
+                <div class="timeline__content">
+                  擔任組合語言課程助教，協助學弟妹解題；參與 USR 計畫引導國小生認識生成式 AI。
+                </div>
+              </div>
+              <div class="timeline__item">
+                <div class="timeline__time">大三下</div>
+                <div class="timeline__content">
+                  參與 2024 微控制器校園菁英班，投入「植感盆栽」專題，獲 DSP 競賽佳作，
+                  論文並獲 2025 數位生活科技研討會暨民生電子論壇最佳論文獎。
+                </div>
+              </div>
+              <div class="timeline__item">
+                <div class="timeline__time">暑假專案</div>
+                <div class="timeline__content">
+                  參與國網中心 OHPC 標案，於 Linux K3s 環境建置 ELK 與多套監控告警系統，
+                  並以 Ansible 完成多節點自動化部署。
+                </div>
+              </div>
+              <div class="timeline__item">
+                <div class="timeline__time">近期</div>
+                <div class="timeline__content">
+                  以 OHPC 經驗撰寫 ELK+機器學習異常偵測論文並獲 TANET2025 接受；
+                  同時進行畢業專題 QLoRA 微調平台設計與實作。
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="blog" class="section">
+          <div class="wrap" data-reveal>
+            <div class="section__head">
+              <h2>部落格筆記</h2>
+              <p>用第一人稱記錄我的研究與專案故事，讓每一次嘗試都能留下可被檢索的線索。</p>
+            </div>
+            <div class="posts">
+              <article class="post" data-reveal style="--delay: 0ms;">
+                <div class="post__meta">大三下｜競賽紀錄</div>
+                <h3>讓植物會表情：植感盆栽</h3>
+                <p>
+                  從微控制器課程延伸到實作競賽，我負責 APP045 單晶片機與手機 App 的通訊，
+                  讓感測器資料即時回傳並顯示。專題以模糊邏輯模擬植物情緒，
+                  透過 OLED 與音效回饋，最終獲 DSP 創思競賽佳作。
+                </p>
+                <ul>
+                  <li>感測器：溫濕度、土壤濕度、光照</li>
+                  <li>互動：OLED 表情 + 音效 + 手機 App</li>
+                  <li>成果：2025 DLT 最佳論文獎</li>
+                </ul>
+              </article>
+              <article class="post" data-reveal style="--delay: 120ms;">
+                <div class="post__meta">暑假專案｜系統實戰</div>
+                <h3>K3s 上的 ELK 異常偵測實作</h3>
+                <p>
+                  在 OHPC 標案中於 Linux K3s 建置 ELK，整合 Prometheus 與 Zabbix 形成監控與告警網。
+                  透過機器學習演算法分析 CPU 與 HTTP 流量異常，成果延伸為 TANET2025 發表論文。
+                </p>
+                <ul>
+                  <li>環境：Ubuntu、Rocky、RHEL9.6</li>
+                  <li>技術：K3s、ELK、Ansible、多節點部署</li>
+                  <li>成果：異常分析圖與論文接受</li>
+                </ul>
+              </article>
+              <article class="post" data-reveal style="--delay: 240ms;">
+                <div class="post__meta">畢業專題｜生成式 AI</div>
+                <h3>8GB GPU 的 QLoRA 微調平台</h3>
+                <p>
+                  以 Taiwan-LLM-7B 為基礎，結合 4-bit 量化與低秩適應，
+                  建立從資料分析、參數建議、訓練監控到推理部署的 MLOps 流程。
+                  初步實驗在 RTX 4060 8GB 上可訓練 7~14B 級模型。
+                </p>
+                <ul>
+                  <li>資料：校園客服問答 2,201 筆訓練 / 115 筆驗證</li>
+                  <li>平台：FastAPI + Docker</li>
+                  <li>我的角色：管線設計、訓練方法、專題結構化</li>
+                </ul>
+              </article>
+              <article class="post" data-reveal style="--delay: 360ms;">
+                <div class="post__meta">教學與服務｜USR</div>
+                <h3>把 AI 帶進教室</h3>
+                <p>
+                  擔任組合語言課程助教，獨自為學弟妹講題與解惑；
+                  參與 USR 計畫，帶領國小生理解生成式 AI 的概念與應用。
+                </p>
+                <ul>
+                  <li>助教：組合語言課程</li>
+                  <li>USR：生成式 AI 推廣與引導</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="section section--alt">
+          <div class="wrap" data-reveal>
+            <div class="section__head">
+              <h2>作品與研究</h2>
+              <p>從論文到原始碼，我習慣把流程整理成可維護、可複製的專案。</p>
+            </div>
+            <div class="cards">
+              <article class="card">
+                <h3>基於 QLoRA 的大語言模型微調 MLOps 架構</h3>
+                <p>
+                  以校園客服為案例，整合資料前處理、品質分析、參數建議、訓練監控、
+                  評估與推理部署，提供資源受限環境下的低門檻微調流程。
+                </p>
+                <div class="card__meta">Taiwan-LLM-7B｜4-bit 量化｜FastAPI｜Docker</div>
+                <a class="card__link" href="https://github.com/circledog/111Project.git" target="_blank" rel="noreferrer">查看原始碼</a>
+              </article>
+              <article class="card">
+                <h3>ELK 與機器學習融合於異常偵測</h3>
+                <p>
+                  在 K3s 輕量化容器環境建置 ELK，結合多種機器學習演算法分析 CPU 與 HTTP 流量，
+                  即時呈現異常並提升監控效率，論文獲 TANET2025 接受。
+                </p>
+                <div class="card__meta">K3s｜ELK｜異常偵測｜監控告警</div>
+                <a class="card__link" href="https://github.com/circledog/network_ML" target="_blank" rel="noreferrer">查看原始碼</a>
+              </article>
+              <article class="card">
+                <h3>植感盆栽（IoT 互動設計）</h3>
+                <p>
+                  透過多種感測器監測環境條件，利用模糊邏輯推估植物情緒，
+                  並以 OLED 表情與音效回饋，讓使用者更有參與感。
+                </p>
+                <div class="card__meta">感測器｜模糊邏輯｜手機 App｜互動體驗</div>
+                <span class="card__tag">DSP 創思競賽佳作</span>
+              </article>
+              <article class="card">
+                <h3>教學與實作小專案</h3>
+                <p>
+                  從自製 Ansible 教學範例到協助校方英文版校網，
+                  我習慣把工具與流程整理成可重複使用的資產。
+                </p>
+                <div class="card__meta">Ansible｜校網英文版</div>
+                <div class="card__links">
+                  <a href="https://github.com/circledog/ansible_exp" target="_blank" rel="noreferrer">Ansible 範例</a>
+                  <a href="https://github.com/circledog/ENweb.git" target="_blank" rel="noreferrer">英文版校網</a>
+                </div>
+              </article>
+            </div>
+            <div class="project-links">
+              <span>更多作品：</span>
+              <a href="https://github.com/circledog" target="_blank" rel="noreferrer">github.com/circledog</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="awards" class="section">
+          <div class="wrap" data-reveal>
+            <div class="section__head">
+              <h2>獎項與發表</h2>
+              <p>把成果輸出成可以被看見的證明。</p>
+            </div>
+            <div class="awards">
+              <figure class="award-card" data-reveal style="--delay: 0ms;">
+                <img src="data/佳作.jpg" alt="第二十屆數位訊號處理創思設計競賽 佳作" />
+                <figcaption>第二十屆數位訊號處理創思設計競賽｜佳作</figcaption>
+              </figure>
+              <figure class="award-card" data-reveal style="--delay: 120ms;">
+                <img src="data/最佳論文獎.jpg" alt="2025 數位生活科技研討會暨民生電子論壇 最佳論文獎" />
+                <figcaption>2025 數位生活科技研討會暨民生電子論壇｜最佳論文獎</figcaption>
+              </figure>
+              <figure class="award-card" data-reveal style="--delay: 240ms;">
+                <img src="data/論文接受信.png" alt="TANET2025 論文接受信" />
+                <figcaption>TANET2025 論文接受</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section id="plan" class="section section--alt">
+          <div class="wrap" data-reveal>
+            <div class="section__head">
+              <h2>學習與研究計畫</h2>
+              <p>我把學習目標拆成短、中、長期，也為研究方向設計可實作的路線。</p>
+            </div>
+            <div class="plan-grid">
+              <div class="plan-card">
+                <h3>學習計畫</h3>
+                <div class="plan-block">
+                  <h4>入學前（短期）</h4>
+                  <ul>
+                    <li>完善畢業專題的功能與文件細節</li>
+                    <li>持續增強英文口說與閱讀能力</li>
+                    <li>以專題成果投稿研討會與競賽</li>
+                  </ul>
+                </div>
+                <div class="plan-block">
+                  <h4>入學後（中期）</h4>
+                  <ul>
+                    <li>依碩士課程設計學習計畫</li>
+                    <li>探索更廣的研究方向與技術</li>
+                    <li>考取 CCNA、AWS、CKA 等國際證照</li>
+                    <li>爭取業界實習機會</li>
+                  </ul>
+                </div>
+                <div class="plan-block">
+                  <h4>未來規劃（長期）</h4>
+                  <ul>
+                    <li>持續關注產業技術發展</li>
+                    <li>關注海內外工作機會並累積經歷</li>
+                    <li>深入研究生成式人工智慧技術</li>
+                    <li>評估繼續研讀博士或服役後就業</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="plan-card">
+                <h3>研究計畫</h3>
+                <p class="plan-title">基於多節點 K8s 架構之容器化深度學習運算平台整合與效能優化研究</p>
+                <ul>
+                  <li>建置支援 GPU 加速的多節點 K8s 深度學習運算環境</li>
+                  <li>評估不同容器化與排程策略對訓練效率的影響</li>
+                  <li>整合 Kubeflow、Ray、KServe、Triton 等模組於 MLOps 流程</li>
+                  <li>結合 Rook-Ceph、MinIO 與 ELK 進行資料與監控整合</li>
+                  <li>建立可重現、可擴充的效能優化與自動化調度方法</li>
+                </ul>
+                <p class="plan-note">
+                  預期成果包含分散式訓練效能分析、平台原型與論文發表，
+                  提供後續 AI 部署與邊緣運算的延伸參考。
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="section">
+          <div class="wrap" data-reveal>
+            <div class="section__head">
+              <h2>聯絡我</h2>
+              <p>如果你對我的專案或研究方向有興趣，歡迎交流。</p>
+            </div>
+            <div class="contact-grid">
+              <div class="contact-card">
+                <h3>電子郵件</h3>
+                <a href="mailto:d11405040@ems.npu.edu.tw">d11405040@ems.npu.edu.tw</a>
+              </div>
+              <div class="contact-card">
+                <h3>GitHub</h3>
+                <a href="https://github.com/circledog" target="_blank" rel="noreferrer">github.com/circledog</a>
+              </div>
+              <div class="contact-card">
+                <h3>個人宣言</h3>
+                <p>用系統化的方式把研究變成可以被使用的作品。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="wrap">
+          <span>© 2025 周晨峻</span>
+          <a href="#top">回到頂端</a>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
